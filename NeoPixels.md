@@ -9,6 +9,9 @@ $ apt-get install arduino
 ```
 And for all OS it can be downloaded from the [Arduino website](https://www.arduino.cc/en/Main/Software)
 
+Open the IDE and load up the .ino files provided.
+Check the PORT and BOARD settings point to the connected Arduino.
+Upload the code. If no changes are visible, reset the device.
 
 ### Development
 
