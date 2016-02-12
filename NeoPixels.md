@@ -13,6 +13,10 @@ Open the IDE and load up the .ino files provided.
 Check the PORT and BOARD settings point to the connected Arduino.
 Upload the code. If no changes are visible, reset the device.
 
+### Using UNO to Control a NANO Connected to NeoPixels
+![Arduino Wiring](http://imgur.com/T25BVsu)
+
+
 ### Development
 
 ### To do
